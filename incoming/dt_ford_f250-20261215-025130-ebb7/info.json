@@ -1,0 +1,20 @@
+{
+  "id": "dt_ford_f250",
+  "name": "Ford F250",
+  "author": "Cheveyo Interactive (conversion), original by RowCropSpecial",
+  "credit": "Original model by RowCropSpecial, converted from the Farming Simulator mod \"Ford F250\"; Not a finished mod just testing the upload and download feature",
+  "from_fs": true,
+  "source": "Ford F250",
+  "description": "",
+  "kind": "pickup",
+  "version": 5,
+  "converter": "1.8.0",
+  "size": 10154566,
+  "zip": "incoming/dt_ford_f250-20261215-025130-ebb7/mod.zip",
+  "zip_sha256": "6a35a381552f164eddda8a1f0cbebbe985f968d37e0fceada227c067b10cef04",
+  "picture": "incoming/dt_ford_f250-20261215-025130-ebb7/picture.jpg",
+  "picture_sha256": "8826725cb00f7dafaf04e4c51fb111e8dab405ca1626cb1b87c89c472c455aa3",
+  "uploaded": "2026-12-15T02:51:30Z",
+  "approved": null,
+  "permission": true
+}
